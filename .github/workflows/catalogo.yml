@@ -1,0 +1,18 @@
+name: Actualizar catalogo
+on:
+  push:
+    paths: ["canciones/**", "crear_catalogo.py", "externas.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  catalogo:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 crear_catalogo.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogo.json
+          git diff --cached --quiet || (git commit -m "Actualizar catalogo" && git push)

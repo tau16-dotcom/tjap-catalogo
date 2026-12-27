@@ -1,0 +1,342 @@
+[
+ {
+  "id": "OpenTaiko 061",
+  "titulo": "The Abyss",
+  "artista": "ok cheez",
+  "notas_por": "OpenTaiko: Colin",
+  "licencia": "CC BY-SA",
+  "niveles": "Oni 9.4 / Difícil 6 / Normal 3 / Fácil 3",
+  "archivos": [
+   {
+    "nombre": "The Abyss.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/061%20-%20The%20Abyss/The%20Abyss.tja",
+    "bytes": 5175
+   },
+   {
+    "nombre": "The Abyss.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/061%20-%20The%20Abyss/The%20Abyss.ogg",
+    "bytes": 4183431
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 074",
+  "titulo": "Spatium Cursu",
+  "artista": "X3ll3n",
+  "notas_por": "OpenTaiko: Komi",
+  "licencia": "CC BY-NC",
+  "niveles": "Oni 7 / Difícil 5 / Normal 3 / Fácil 2",
+  "archivos": [
+   {
+    "nombre": "Spatium Cursu.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/074%20-%20Spatium%20Cursu/Spatium%20Cursu.tja",
+    "bytes": 3643
+   },
+   {
+    "nombre": "audio.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/074%20-%20Spatium%20Cursu/audio.ogg",
+    "bytes": 1799429
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 077",
+  "titulo": "Meowmetic",
+  "artista": "HHS",
+  "notas_por": "OpenTaiko: Colin",
+  "licencia": "CC BY-SA",
+  "niveles": "Fácil 1 / Normal 2 / Difícil 4 / Oni 7",
+  "archivos": [
+   {
+    "nombre": "Meowmetic.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/077%20-%20Meowmetic/Meowmetic.tja",
+    "bytes": 3586
+   },
+   {
+    "nombre": "Meowmetic.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/077%20-%20Meowmetic/Meowmetic.ogg",
+    "bytes": 4532601
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 078",
+  "titulo": "the garden",
+  "artista": "AZALI",
+  "notas_por": "OpenTaiko: Komi",
+  "licencia": "CC BY-NC-SA",
+  "niveles": "Fácil 1 / Normal 2 / Difícil 4 / Oni 6",
+  "archivos": [
+   {
+    "nombre": "the garden.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/078%20-%20the%20garden/the%20garden.tja",
+    "bytes": 2502
+   },
+   {
+    "nombre": "the garden.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/078%20-%20the%20garden/the%20garden.ogg",
+    "bytes": 1216433
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 079",
+  "titulo": "MECHANICAL GOD",
+  "artista": "AZALI × Crow",
+  "notas_por": "OpenTaiko: Komi",
+  "licencia": "CC BY-NC-SA",
+  "niveles": "Fácil 2 / Normal 4 / Difícil 6 / Oni 8.6 / Ura 10.4",
+  "archivos": [
+   {
+    "nombre": "MECHANICAL GOD.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/079%20-%20MECHANICAL%20GOD/MECHANICAL%20GOD.tja",
+    "bytes": 11475
+   },
+   {
+    "nombre": "MECHANICAL GOD.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/079%20-%20MECHANICAL%20GOD/MECHANICAL%20GOD.ogg",
+    "bytes": 1620881
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 084",
+  "titulo": "Next To You",
+  "artista": "Astedroid & X3ll3n",
+  "notas_por": "OpenTaiko: sadkay",
+  "licencia": "CC BY-NC",
+  "niveles": "Ura 8.4 / Oni 6 / Difícil 5 / Normal 3 / Fácil 3",
+  "archivos": [
+   {
+    "nombre": "Next To You.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/084%20-%20Next%20To%20You/Next%20To%20You.tja",
+    "bytes": 15036
+   },
+   {
+    "nombre": "Next To You.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/084%20-%20Next%20To%20You/Next%20To%20You.ogg",
+    "bytes": 4414860
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 085",
+  "titulo": "i don't want to see the people i love see me in pain so i sometimes just wanna be left alone to cry in the dark",
+  "artista": "Sukima Altera",
+  "notas_por": "OpenTaiko: Colin",
+  "licencia": "CC BY",
+  "niveles": "Fácil 3 / Normal 5 / Difícil 7 / Oni 10.2",
+  "archivos": [
+   {
+    "nombre": "leftalone.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/085%20-%20Very%20long%20title/leftalone.tja",
+    "bytes": 158932
+   },
+   {
+    "nombre": "leftalone.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/085%20-%20Very%20long%20title/leftalone.ogg",
+    "bytes": 2336177
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 091",
+  "titulo": "thumb wrestling",
+  "artista": "ok cheez",
+  "notas_por": "OpenTaiko: DragonRatTiger, bol",
+  "licencia": "CC BY-SA",
+  "niveles": "Oni 10.1 / Difícil 8.0 / Normal 6 / Fácil 5.0",
+  "archivos": [
+   {
+    "nombre": "thumb wrestling.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/091%20-%20thumb%20wrestling/thumb%20wrestling.tja",
+    "bytes": 10210
+   },
+   {
+    "nombre": "thumb wrestling.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/02%20OpenTaiko%20Chapter%20II/091%20-%20thumb%20wrestling/thumb%20wrestling.ogg",
+    "bytes": 7631551
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 127",
+  "titulo": "A symphony of a million years",
+  "artista": "oxoplasmaP ft. Defoko",
+  "notas_por": "OpenTaiko: Komi",
+  "licencia": "CC BY",
+  "niveles": "Oni 8.3 / Difícil 5 / Normal 5 / Fácil 4 / Ura 10.4",
+  "archivos": [
+   {
+    "nombre": "A symphony of a million years.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/03%20OpenTaiko%20Chapter%20III/127%20-%20A%20symphony%20of%20a%20million%20years/A%20symphony%20of%20a%20million%20years.tja",
+    "bytes": 13099
+   },
+   {
+    "nombre": "A symphony of a million years.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/03%20OpenTaiko%20Chapter%20III/127%20-%20A%20symphony%20of%20a%20million%20years/A%20symphony%20of%20a%20million%20years.ogg",
+    "bytes": 2930633
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 215",
+  "titulo": "nicotine (Teocore Remix)",
+  "artista": "jackuw & Teocore",
+  "notas_por": "OpenTaiko: Komi",
+  "licencia": "CC BY",
+  "niveles": "Oni 8.0 / Difícil 5 / Normal 4 / Fácil 3",
+  "archivos": [
+   {
+    "nombre": "nicotine.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/05%20OpenTaiko%20Chapter%20V/215%20-%20nicotine/nicotine.tja",
+    "bytes": 3652
+   },
+   {
+    "nombre": "nicotine.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/05%20OpenTaiko%20Chapter%20V/215%20-%20nicotine/nicotine.ogg",
+    "bytes": 3170367
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 235",
+  "titulo": "Unfortunate Utopia",
+  "artista": "Wyvren vs. Marilette Aokisama",
+  "notas_por": "OpenTaiko: DiamondN1nja, bol, sadkay",
+  "licencia": "CC BY-SA",
+  "niveles": "Ura 11.9 / Oni 10.6 / Difícil 9.5 / Normal 8.0 / Fácil 6.0",
+  "archivos": [
+   {
+    "nombre": "Unfortunate Utopia.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/06%20OpenTaiko%20Chapter%20VI/235%20-%20Unfortunate%20Utopia/Unfortunate%20Utopia.tja",
+    "bytes": 13119
+   },
+   {
+    "nombre": "Unfortunate Utopia.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/06%20OpenTaiko%20Chapter%20VI/235%20-%20Unfortunate%20Utopia/Unfortunate%20Utopia.ogg",
+    "bytes": 3653745
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 295",
+  "titulo": "You've Got Mail!",
+  "artista": "Phantoskii",
+  "notas_por": "OpenTaiko: BeaniCraft",
+  "licencia": "CC BY-SA",
+  "niveles": "Ura 10.3 / Oni 8.5 / Difícil 6 / Normal 6 / Fácil 2",
+  "archivos": [
+   {
+    "nombre": "You've Got Mail!.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/295%20-%20You%27ve%20Got%20Mail%21/You%27ve%20Got%20Mail%21.tja",
+    "bytes": 26176
+   },
+   {
+    "nombre": "You've Got Mail!.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/295%20-%20You%27ve%20Got%20Mail%21/You%27ve%20Got%20Mail%21.ogg",
+    "bytes": 2756445
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 298",
+  "titulo": "Ruby",
+  "artista": "BilliumMoto",
+  "notas_por": "OpenTaiko: Ryuto Setsujin",
+  "licencia": "CC BY-NC-SA",
+  "niveles": "Oni 9.4 / Difícil 7 / Normal 5 / Fácil 2",
+  "archivos": [
+   {
+    "nombre": "Ruby.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/298%20-%20Ruby/Ruby.tja",
+    "bytes": 5232
+   },
+   {
+    "nombre": "Ruby.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/298%20-%20Ruby/Ruby.ogg",
+    "bytes": 2919024
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 305",
+  "titulo": "Heart of the Cards",
+  "artista": "dogthing feat. Miku Hatsune",
+  "notas_por": "OpenTaiko: Komi",
+  "licencia": "CC BY",
+  "niveles": "Fácil 3 / Normal 4 / Difícil 5 / Oni 6 / Ura 9.5",
+  "archivos": [
+   {
+    "nombre": "Heart of the Cards.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/305%20-%20Heart%20of%20the%20Cards/Heart%20of%20the%20Cards.tja",
+    "bytes": 6486
+   },
+   {
+    "nombre": "Heart of the Cards.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/305%20-%20Heart%20of%20the%20Cards/Heart%20of%20the%20Cards.ogg",
+    "bytes": 7449826
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 306",
+  "titulo": "Melpomene's Cry",
+  "artista": "FrankleAnkles",
+  "notas_por": "OpenTaiko: YSTAR-T",
+  "licencia": "CC BY-SA",
+  "niveles": "Ura 10.2 / Oni 8.6 / Difícil 7 / Normal 6 / Fácil 4",
+  "archivos": [
+   {
+    "nombre": "Melpomene's Cry.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/306%20-%20Melpomene%27s%20Cry/Melpomene%27s%20Cry.tja",
+    "bytes": 7233
+   },
+   {
+    "nombre": "Melpomene's Cry.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/306%20-%20Melpomene%27s%20Cry/Melpomene%27s%20Cry.ogg",
+    "bytes": 3998152
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 310",
+  "titulo": "SaSaYaKi",
+  "artista": "NaRouDaK",
+  "notas_por": "OpenTaiko: Makotora",
+  "licencia": "CC BY",
+  "niveles": "Ura 10.7 / Oni 9.6 / Difícil 8.0 / Normal 6 / Fácil 5.0",
+  "archivos": [
+   {
+    "nombre": "SaSaYaKi.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/310%20-%20SaSaYaKi/SaSaYaKi.tja",
+    "bytes": 17478
+   },
+   {
+    "nombre": "SaSaYaKi.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/07%20OpenTaiko%20Chapter%20VII/310%20-%20SaSaYaKi/SaSaYaKi.ogg",
+    "bytes": 4447412
+   }
+  ]
+ },
+ {
+  "id": "OpenTaiko 363",
+  "titulo": "CHANGE YOUR MIND",
+  "artista": "dogthing feat. Luka Megurine",
+  "notas_por": "OpenTaiko: Colin",
+  "licencia": "CC BY-SA",
+  "niveles": "Fácil 3 / Normal 3 / Difícil 6 / Oni 7",
+  "archivos": [
+   {
+    "nombre": "CHANGE YOUR MIND.tja",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/08%20OpenTaiko%20Chapter%20VIII/363%20-%20CHANGE%20YOUR%20MIND/CHANGE%20YOUR%20MIND.tja",
+    "bytes": 4369
+   },
+   {
+    "nombre": "CHANGE YOUR MIND.ogg",
+    "url": "https://raw.githubusercontent.com/OpenTaiko/OpenTaiko-Soundtrack/2fc43ade5835c092f2c1b772e15e9df731a4ef29/08%20OpenTaiko%20Chapter%20VIII/363%20-%20CHANGE%20YOUR%20MIND/CHANGE%20YOUR%20MIND.ogg",
+    "bytes": 2594622
+   }
+  ]
+ }
+]
